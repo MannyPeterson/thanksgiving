@@ -1,0 +1,10 @@
+# Built programs
+thanksgiving
+thanksgiving.exe
+
+# Compiler leftovers (MSVC, GCC, Clang)
+*.o
+*.obj
+*.pdb
+*.ilk
+*.dSYM/
