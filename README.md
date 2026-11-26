@@ -1,4 +1,4 @@
-# thanksgiving
+# Happy Thanksgiving
 
 A small, deliberately unreadable C program. What does it do? Compile it and find out.
 
